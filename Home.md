@@ -1,6 +1,6 @@
-**NAMA : PANI PERMATASARI**  
-**NIM : 09011182328088**  
-**KELAS : SK3A**  
+**NAMA           : PANI PERMATASARI**  
+**NIM            : 09011182328088**  
+**KELAS          : SK3A**  
 **DOSEN PENGAMPU : ADI HERMANSYAH,S.Kom.,M.T**  
 
 ***
